@@ -35,6 +35,9 @@ app.use("/api/tasks",taskRoutes);
 app.use("/api/reports",reportRoutes);
 
 app.use("/uploads", express.static(path.join(__dirname, "uploads")));
+app.use("/",(res,req)=>{
+    console.log('api');
+})
 //Start Server
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
